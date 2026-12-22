@@ -24,6 +24,19 @@ An AI agent that lets you chat with a MySQL database in plain English. Ask a que
 - Results are capped at 50 rows.
 - Only the last 5 questions are sent as context.
 
+## Project structure
+
+- app.py: the final Streamlit chat app, run this one
+- db_tools.py: the database tools, get_schema and run_query with read-only safety
+- test_db.py: a quick script to check the database connection
+- list_models.py: lists the Groq models available to my API key
+- main.py: my first console chat agent, the starting point
+- main_gettime.py: console agent with clock and calculator tools, where I learned the tool-calling loop
+
+## Learning journey
+
+I built this in stages. First a simple console chatbot, then tool calling with a clock and calculator, then database tools, and finally the Streamlit front end.
+
 ## Setup
 
 1. Clone the repo and create a virtual environment.
